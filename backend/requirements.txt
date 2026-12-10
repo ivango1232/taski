@@ -1,3 +1,6 @@
 Django==5.2.12
 djangorestframework==3.17.1
 django-cors-headers==4.6.0
+gunicorn==20.1.0
+# Gunicorn 20.1.0 imports pkg_resources.
+setuptools<81

@@ -129,3 +129,6 @@ dmypy.json
 .pyre/
 
 /node_modules
+
+# Collected Django static files
+/backend/static_backend/
